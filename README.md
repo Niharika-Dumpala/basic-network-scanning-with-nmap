@@ -4,28 +4,28 @@
 
 Basic network scanning with Nmap helps identify active hosts and open ports on a network.
 
-## 📌 Overview
+##  Overview
 This project demonstrates basic network scanning techniques using Nmap (Network Mapper). Nmap is an open-source tool used for network discovery and security auditing.
 
 The project covers simple commands to identify active hosts, open ports, and services running on a network.
 
----
 
-## 🛠️ Tools Used
+
+##  Tools Used
 - Nmap
 - Command Line Interface (CLI)
 - Operating System: Windows / Linux
 
----
 
-## 📚 What is Nmap?
+
+##  What is Nmap?
 Nmap (Network Mapper) is a powerful tool used to:
 - Discover hosts in a network
 - Detect open ports
 - Identify running services
 - Perform security auditing
 
----
+
 ## Commands:
 
 nmap 10.10.103.14
