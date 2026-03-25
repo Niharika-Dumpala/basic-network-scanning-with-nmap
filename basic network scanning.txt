@@ -1,0 +1,37 @@
+
+Task1:Basic-network-scanning-with-map
+
+1.nmap 10.10.103.14
+
+Output
+
+PORT    STATE SERVICE
+135/tcp open  msrpc
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+
+2.nmap -sV 10.10.103.14
+
+Output
+
+PORT    STATE SERVICE       VERSION
+135/tcp open  msrpc         Microsoft Windows RPC
+139/tcp open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp open  microsoft-ds?
+
+3.nmap -p- 10.10.103.14
+
+Output
+
+PORT      STATE    SERVICE
+135/tcp   open     msrpc
+137/tcp   filtered netbios-ns
+139/tcp   open     netbios-ssn
+445/tcp   open     microsoft-ds
+5040/tcp  open     unknown
+49664/tcp open     unknown
+49665/tcp open     unknown
+49668/tcp open     unknown
+49669/tcp open     unknown
+49672/tcp open     unknown
+49680/tcp open     unknown
